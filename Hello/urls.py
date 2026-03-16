@@ -21,7 +21,7 @@ from home import views
 
 admin.site.site_header = "Yash Ice Creams Admin"
 admin.site.site_title = "Yash Ice Creams Admin Portal"
-admin.site.index_title = "Welcome to Yash Ice Creams"
+admin.site.index_title = "Welcome to  Ice Creams"
 
 urlpatterns = [
     path('admin/', admin.site.urls),
